@@ -1,10 +1,10 @@
 {
   "stable": {
-    "version": "1.149.1",
-    "commit": "b26542a094470aaf60ce086474e7ff20588b3d0f",
+    "version": "1.150.0",
+    "commit": "c1c08d4bc39acf595a956a93846b9cd257d466af",
     "sha256": {
-      "x64": "99c0a2e5000b4a11b18c87b2dd6dfbc87a56625390ee5f1ad006f5c415827a15",
-      "arm64": "3a2117557d053db9da8a2b4a3913869673bcc2ba8161e2de5c2c285ec55b7fd3"
+      "x64": "dcb04de173e3ab7579265b13c9b946d017404585e4e10ed3d46ad248b2c764c6",
+      "arm64": "228d8b65fdac557ee42a4a60aad72afc63f7c4bf3cd66d5c4cb67beb43a4c4d8"
     }
   }
 }
